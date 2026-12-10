@@ -1,0 +1,682 @@
+{
+  "13": {
+    "status": "eligible",
+    "available_epochs": 283,
+    "discovery_eligibility": {
+      "min_epochs": 180,
+      "min_span": 814.6827430999983,
+      "supported": 137,
+      "longest_supported_run": 63,
+      "bound": 365,
+      "eligible": true
+    },
+    "windows": {
+      "first": {
+        "eligibility": {
+          "min_epochs": 180,
+          "min_span": 814.6827430999983,
+          "supported": 137,
+          "longest_supported_run": 63,
+          "bound": 365,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": true,
+          "dispersion": true
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": 270,
+            "score": 0.537387436268445,
+            "k": 0,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": 240,
+            "score": -0.0059325882614938985,
+            "k": 0,
+            "within_ten": true
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": -270,
+            "score": 0.537387436268445,
+            "k": 1,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": -240,
+            "score": -0.0059325882614938985,
+            "k": 0,
+            "within_ten": true
+          }
+        }
+      },
+      "later": {
+        "eligibility": {
+          "min_epochs": 103,
+          "min_span": 934.2436689999959,
+          "supported": 37,
+          "longest_supported_run": 11,
+          "bound": 420,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": false,
+          "dispersion": false
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": 195,
+            "score": 0.41916357187967435,
+            "k": 19,
+            "within_ten": false
+          },
+          "dispersion": {
+            "lag_days": 195,
+            "score": -0.012975454179036679,
+            "k": 27,
+            "within_ten": false
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": -195,
+            "score": 0.41916357187967435,
+            "k": 25,
+            "within_ten": false
+          },
+          "dispersion": {
+            "lag_days": -195,
+            "score": -0.012975454179036679,
+            "k": 27,
+            "within_ten": false
+          }
+        }
+      },
+      "all": {
+        "eligibility": {
+          "min_epochs": 283,
+          "min_span": 1753.0094328999985,
+          "supported": 315,
+          "longest_supported_run": 315,
+          "bound": 785,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": true,
+          "dispersion": true
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": 270,
+            "score": 0.39782214496437107,
+            "k": 40,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": 235,
+            "score": -0.007902056043175287,
+            "k": 1,
+            "within_ten": true
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": -270,
+            "score": 0.39782214496437107,
+            "k": 51,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": -235,
+            "score": -0.007902056043175287,
+            "k": 0,
+            "within_ten": true
+          }
+        }
+      }
+    },
+    "detection_vs_depth": {
+      "A_given_B": {
+        "median": 20.5900002,
+        "cells": {
+          "shallow": {
+            "n": 187,
+            "both": 104
+          },
+          "deep": {
+            "n": 188,
+            "both": 177
+          },
+          "tie": {
+            "n": 2,
+            "both": 2
+          }
+        }
+      },
+      "B_given_A": {
+        "median": 20.7700005,
+        "cells": {
+          "shallow": {
+            "n": 139,
+            "both": 138
+          },
+          "deep": {
+            "n": 141,
+            "both": 141
+          },
+          "tie": {
+            "n": 4,
+            "both": 4
+          }
+        }
+      }
+    }
+  },
+  "14": {
+    "status": "ineligible",
+    "available_epochs": 7,
+    "discovery_eligibility": {
+      "min_epochs": 7,
+      "min_span": 636.1189120000054,
+      "supported": 0,
+      "longest_supported_run": 0,
+      "bound": 285,
+      "eligible": false
+    }
+  },
+  "15": {
+    "status": "ineligible",
+    "available_epochs": 20,
+    "discovery_eligibility": {
+      "min_epochs": 20,
+      "min_span": 1175.7987962999978,
+      "supported": 0,
+      "longest_supported_run": 0,
+      "bound": 525,
+      "eligible": false
+    }
+  },
+  "16": {
+    "status": "eligible",
+    "available_epochs": 680,
+    "discovery_eligibility": {
+      "min_epochs": 180,
+      "min_span": 427.88303240000096,
+      "supported": 33,
+      "longest_supported_run": 33,
+      "bound": 190,
+      "eligible": true
+    },
+    "windows": {
+      "first": {
+        "eligibility": {
+          "min_epochs": 180,
+          "min_span": 427.88303240000096,
+          "supported": 33,
+          "longest_supported_run": 33,
+          "bound": 190,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": true,
+          "dispersion": true
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": 55,
+            "score": 0.16181615196750485,
+            "k": 50,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": 55,
+            "score": -0.021890125598723883,
+            "k": 0,
+            "within_ten": true
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": -55,
+            "score": 0.16181615196750485,
+            "k": 41,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": -55,
+            "score": -0.021890125598723883,
+            "k": 7,
+            "within_ten": true
+          }
+        }
+      },
+      "later": {
+        "eligibility": {
+          "min_epochs": 500,
+          "min_span": 1207.8608448999948,
+          "supported": 217,
+          "longest_supported_run": 217,
+          "bound": 540,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": true,
+          "dispersion": true
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": -180,
+            "score": 0.2709020767675224,
+            "k": 32,
+            "within_ten": false
+          },
+          "dispersion": {
+            "lag_days": -480,
+            "score": -0.027599035807985443,
+            "k": 80,
+            "within_ten": false
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": 180,
+            "score": 0.2709020767675224,
+            "k": 21,
+            "within_ten": false
+          },
+          "dispersion": {
+            "lag_days": 480,
+            "score": -0.027599035807985443,
+            "k": 54,
+            "within_ten": false
+          }
+        }
+      },
+      "all": {
+        "eligibility": {
+          "min_epochs": 680,
+          "min_span": 1637.7228008999955,
+          "supported": 295,
+          "longest_supported_run": 295,
+          "bound": 735,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": true,
+          "dispersion": true
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": -680,
+            "score": 0.18476859268291998,
+            "k": 75,
+            "within_ten": false
+          },
+          "dispersion": {
+            "lag_days": -615,
+            "score": -0.027451237441271745,
+            "k": 45,
+            "within_ten": false
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": 680,
+            "score": 0.18476859268291998,
+            "k": 51,
+            "within_ten": false
+          },
+          "dispersion": {
+            "lag_days": 615,
+            "score": -0.027451237441271745,
+            "k": 0,
+            "within_ten": false
+          }
+        }
+      }
+    },
+    "detection_vs_depth": {
+      "A_given_B": {
+        "median": 21.4799995,
+        "cells": {
+          "deep": {
+            "n": 354,
+            "both": 349
+          },
+          "shallow": {
+            "n": 351,
+            "both": 323
+          },
+          "tie": {
+            "n": 8,
+            "both": 8
+          }
+        }
+      },
+      "B_given_A": {
+        "median": 21.3600006,
+        "cells": {
+          "deep": {
+            "n": 473,
+            "both": 428
+          },
+          "shallow": {
+            "n": 464,
+            "both": 242
+          },
+          "tie": {
+            "n": 11,
+            "both": 10
+          }
+        }
+      }
+    }
+  },
+  "17": {
+    "status": "eligible",
+    "available_epochs": 452,
+    "discovery_eligibility": {
+      "min_epochs": 180,
+      "min_span": 539.6580671000047,
+      "supported": 73,
+      "longest_supported_run": 65,
+      "bound": 240,
+      "eligible": true
+    },
+    "windows": {
+      "first": {
+        "eligibility": {
+          "min_epochs": 180,
+          "min_span": 539.6580671000047,
+          "supported": 73,
+          "longest_supported_run": 65,
+          "bound": 240,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": true,
+          "dispersion": true
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": -135,
+            "score": 0.536706877574274,
+            "k": 11,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": -215,
+            "score": -0.018649745636207783,
+            "k": 43,
+            "within_ten": true
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": 135,
+            "score": 0.536706877574274,
+            "k": 5,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": 215,
+            "score": -0.018649745636207783,
+            "k": 84,
+            "within_ten": true
+          }
+        }
+      },
+      "later": {
+        "eligibility": {
+          "min_epochs": 272,
+          "min_span": 1245.3030323999992,
+          "supported": 223,
+          "longest_supported_run": 223,
+          "bound": 560,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": true,
+          "dispersion": true
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": 300,
+            "score": 0.33005197433547506,
+            "k": 89,
+            "within_ten": false
+          },
+          "dispersion": {
+            "lag_days": 380,
+            "score": -0.021530618422025912,
+            "k": 17,
+            "within_ten": false
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": -300,
+            "score": 0.33005197433547506,
+            "k": 80,
+            "within_ten": false
+          },
+          "dispersion": {
+            "lag_days": -380,
+            "score": -0.021530618422025912,
+            "k": 46,
+            "within_ten": false
+          }
+        }
+      },
+      "all": {
+        "eligibility": {
+          "min_epochs": 452,
+          "min_span": 1785.9852315000026,
+          "supported": 321,
+          "longest_supported_run": 321,
+          "bound": 800,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": true,
+          "dispersion": true
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": 795,
+            "score": 0.4415126829140206,
+            "k": 56,
+            "within_ten": false
+          },
+          "dispersion": {
+            "lag_days": 790,
+            "score": -0.025953781514792183,
+            "k": 16,
+            "within_ten": false
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": -795,
+            "score": 0.4415126829140206,
+            "k": 62,
+            "within_ten": false
+          },
+          "dispersion": {
+            "lag_days": -790,
+            "score": -0.025953781514792183,
+            "k": 81,
+            "within_ten": false
+          }
+        }
+      }
+    },
+    "detection_vs_depth": {
+      "A_given_B": {
+        "median": 21.2999992,
+        "cells": {
+          "deep": {
+            "n": 225,
+            "both": 225
+          },
+          "shallow": {
+            "n": 222,
+            "both": 222
+          },
+          "tie": {
+            "n": 5,
+            "both": 5
+          }
+        }
+      },
+      "B_given_A": {
+        "median": 21.0050001,
+        "cells": {
+          "deep": {
+            "n": 366,
+            "both": 319
+          },
+          "shallow": {
+            "n": 366,
+            "both": 133
+          }
+        }
+      }
+    }
+  },
+  "18": {
+    "status": "eligible",
+    "available_epochs": 148,
+    "discovery_eligibility": {
+      "min_epochs": 148,
+      "min_span": 1528.8025695000033,
+      "supported": 199,
+      "longest_supported_run": 49,
+      "bound": 685,
+      "eligible": true
+    },
+    "windows": {
+      "first": {
+        "eligibility": {
+          "min_epochs": 148,
+          "min_span": 1528.8025695000033,
+          "supported": 199,
+          "longest_supported_run": 49,
+          "bound": 685,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": true,
+          "dispersion": true
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": -585,
+            "score": 0.4790688862035176,
+            "k": 8,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": -680,
+            "score": -0.010555449176578045,
+            "k": 6,
+            "within_ten": true
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": 585,
+            "score": 0.4790688862035176,
+            "k": 10,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": 680,
+            "score": -0.010555449176578045,
+            "k": 0,
+            "within_ten": true
+          }
+        }
+      },
+      "later": {
+        "eligibility": {
+          "eligible": false,
+          "min_epochs": 0
+        }
+      },
+      "all": {
+        "eligibility": {
+          "min_epochs": 148,
+          "min_span": 1528.8025695000033,
+          "supported": 199,
+          "longest_supported_run": 49,
+          "bound": 685,
+          "eligible": true
+        },
+        "support_at_discovery": {
+          "pearson": true,
+          "dispersion": true
+        },
+        "forward": {
+          "pearson": {
+            "lag_days": -585,
+            "score": 0.4790688862035176,
+            "k": 8,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": -680,
+            "score": -0.010555449176578045,
+            "k": 6,
+            "within_ten": true
+          }
+        },
+        "reverse": {
+          "pearson": {
+            "lag_days": 585,
+            "score": 0.4790688862035176,
+            "k": 10,
+            "within_ten": true
+          },
+          "dispersion": {
+            "lag_days": 680,
+            "score": -0.010555449176578045,
+            "k": 0,
+            "within_ten": true
+          }
+        }
+      }
+    },
+    "detection_vs_depth": {
+      "A_given_B": {
+        "median": 20.6399994,
+        "cells": {
+          "deep": {
+            "n": 106,
+            "both": 98
+          },
+          "shallow": {
+            "n": 106,
+            "both": 50
+          }
+        }
+      },
+      "B_given_A": {
+        "median": 20.8800001,
+        "cells": {
+          "deep": {
+            "n": 78,
+            "both": 77
+          },
+          "shallow": {
+            "n": 78,
+            "both": 71
+          }
+        }
+      }
+    }
+  }
+}

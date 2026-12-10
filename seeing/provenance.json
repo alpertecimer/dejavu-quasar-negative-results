@@ -1,0 +1,84 @@
+{
+  "target": "J0826+7002",
+  "components": [
+    {
+      "name": "J0826+7002_A",
+      "gaia_dr3": "1097468636388676608",
+      "ra_deg": 126.53489916666669,
+      "dec_deg": 70.04488027777778
+    },
+    {
+      "name": "J0826+7002_B",
+      "gaia_dr3": "1097468632092418304",
+      "ra_deg": 126.53333583333334,
+      "dec_deg": 70.04640916666666
+    }
+  ],
+  "separation_arcsec": 5.829494896208927,
+  "snapshot_inputs": [
+    {
+      "filename": "archive.csv",
+      "url": "https://irsa.ipac.caltech.edu/TAP/sync?QUERY=SELECT+TOP+8000+expid%2Crcid%2Cfield%2Cccdid%2Cqid%2Cfiltercode%2Cfilefracday%2Cseeing+FROM+ztf.ztf_current_meta_sci+WHERE+field%3D840+AND+rcid%3D43+AND+filtercode%3D%27zr%27+AND+obsjd+BETWEEN+2458500+AND+2460301&FORMAT=csv&MAXREC=8000",
+      "table": "ztf.ztf_current_meta_sci",
+      "sha256": "a31b8aee45af13a185cd1d053f6692c1beaee6b51a240001e8b29753126a908d",
+      "rows": 529,
+      "bytes": 25913,
+      "utc": "2026-12-07T22:11:53.375514+00:00",
+      "columns": [
+        "expid",
+        "rcid",
+        "field",
+        "ccdid",
+        "qid",
+        "filtercode",
+        "filefracday",
+        "seeing"
+      ],
+      "terms": "https://irsa.ipac.caltech.edu/data_use_terms.html"
+    },
+    {
+      "filename": "1869204100019355.csv",
+      "component": "A",
+      "oid": "1869204100019355",
+      "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=1869204100019355&COLLECTION=ztf_dr24&TIME=58500+60300&FORMAT=CSV",
+      "sha256": "632ce9f1c8785d1754702e4c8462fe89749b6d74d54f5a3175ea55c9e74c29cc",
+      "bytes": 13618,
+      "rows": 53,
+      "utc": "2026-11-28T13:55:53+00:00",
+      "release": "ZTF DR24"
+    },
+    {
+      "filename": "840211400001937.csv",
+      "component": "A",
+      "oid": "840211400001937",
+      "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=840211400001937&COLLECTION=ztf_dr24&TIME=58500+60300&FORMAT=CSV",
+      "sha256": "1d0140116a8b86ce964aaa27d6885cf84afb335a5ea9191a25f9bf287ecb532f",
+      "bytes": 131274,
+      "rows": 521,
+      "utc": "2026-11-28T13:55:55+00:00",
+      "release": "ZTF DR24"
+    },
+    {
+      "filename": "1869204100027792.csv",
+      "component": "B",
+      "oid": "1869204100027792",
+      "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=1869204100027792&COLLECTION=ztf_dr24&TIME=58500+60300&FORMAT=CSV",
+      "sha256": "93828d9e5b5c733dc3d867d03327ae8a5d90e4a9f7c5120b2f71b53ae55c48bf",
+      "bytes": 11065,
+      "rows": 43,
+      "utc": "2026-11-28T13:55:54+00:00",
+      "release": "ZTF DR24"
+    },
+    {
+      "filename": "840211400027836.csv",
+      "component": "B",
+      "oid": "840211400027836",
+      "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?ID=840211400027836&COLLECTION=ztf_dr24&TIME=58500+60300&FORMAT=CSV",
+      "sha256": "b983922fe671bb659f12c51bf50b19c0608d3dacf70deaf7b226d45a30d74da8",
+      "bytes": 113977,
+      "rows": 451,
+      "utc": "2026-11-28T13:55:56+00:00",
+      "release": "ZTF DR24"
+    }
+  ]
+}

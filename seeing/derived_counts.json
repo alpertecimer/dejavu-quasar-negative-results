@@ -1,0 +1,53 @@
+{
+  "median_fwhm_arcsec": 1.98659,
+  "conditional_depth_cells": {
+    "shallow_sharp": {
+      "n": 62,
+      "both": 59
+    },
+    "shallow_broad": {
+      "n": 167,
+      "both": 116
+    },
+    "deep_sharp": {
+      "n": 172,
+      "both": 172
+    },
+    "tie_broad": {
+      "n": 6,
+      "both": 6
+    },
+    "deep_broad": {
+      "n": 63,
+      "both": 63
+    },
+    "tie_sharp": {
+      "n": 2,
+      "both": 2
+    }
+  },
+  "median_limitmag": 20.8500004,
+  "b_attrition_by_fwhm": {
+    "sharp": {
+      "accepted": 233,
+      "no_row_for_selected_B_object": 3
+    },
+    "broad": {
+      "accepted": 185,
+      "no_row_for_selected_B_object": 43,
+      "outside_match_radius": 8
+    }
+  },
+  "neighbor_pairs": {
+    "00": 9,
+    "01": 3,
+    "10": 31,
+    "11": 181
+  },
+  "similar_depth_pairs": {
+    "00": 5,
+    "01": 0,
+    "10": 5,
+    "11": 48
+  }
+}

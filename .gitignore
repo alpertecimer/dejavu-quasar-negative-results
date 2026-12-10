@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv*/
+*.fits*
+data/raw/
+CACHE/
+.env

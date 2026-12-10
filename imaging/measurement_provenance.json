@@ -1,0 +1,22 @@
+{
+  "source_path_in_original_project": "results/PH06/patches.json",
+  "source_sha256": "5c72fcdd4ca021ca54b93a91158deca336631a1f458987056d60b6b0ac93502c",
+  "source_git_commit": "deb5c7e43d03995130e11af245c63015ddba3f1e",
+  "source_input_hashes": {
+    "measurements.json": "960d417971e526cdb872a29ed2e334befecbd6e166727cf46a57b466c09fd378",
+    "PH06b_run.py": "2bff4fc540141f17ad386996d05157c3a4b5f3bbe9b767ff37b1756b50822b4a",
+    "PH06b_plan.md": "04cc3ec79eedbd9e82a4ecd5113b4c92ff8ae80e16e70a1fbf8ddd6af0a8a23a",
+    "PH06_model.py": "781f33ec2db2871a95549e14401b030fa671f50e239c853fd0092d2c8fb4b8ed"
+  },
+  "source_input_hash_convention": "SHA-256 after CRLF normalization to LF",
+  "export_scope": "11 original negative challenges including blank, plus all 28 new scenarios, for each field. Null maxima include each recorded draw and each patch size.",
+  "simulation_draws_per_field_and_size": 256,
+  "seed_base": 46021,
+  "export_sha256": {
+    "fields.csv": "b88b1a63a25f118a552efd4664d5a3c7ceb76441111c47e396f5df55580eced8",
+    "cases.csv": "22c253d62698671309fd9cd2af910a0fb43568101ae6c038166bf3f278248a61",
+    "trials.csv": "7ecb844fa861585afe378571c2b7c9c59ef9332624e419244c062f2f4c23a958",
+    "null_maxima.csv": "81679232211a49568a19863fc984e49d97b88b866324baad6a76951c8c828603",
+    "archive_manifest.json": "c1435d832b507a477fc8b1c7848cd3351823f9efd77ad182a2f96b7d28d17fe8"
+  }
+}

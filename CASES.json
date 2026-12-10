@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+  "discovery_claim": false,
+  "cases": [
+    {
+      "id": "time_delay",
+      "evidence": "time_delay/expected.json",
+      "readme": "time_delay/README.md",
+      "result": "False crossing in both orders",
+      "limit": "Four eligible pairs cannot measure a survey error rate."
+    },
+    {
+      "id": "seeing",
+      "evidence": "seeing/derived_counts.json",
+      "readme": "seeing/README.md",
+      "result": "Companion selection varies with image quality",
+      "limit": "Conditional on accepted A in a single field."
+    },
+    {
+      "id": "imaging",
+      "evidence": "imaging/trials.csv",
+      "readme": "imaging/README.md",
+      "result": "34 of 112 localized against a target of 56",
+      "limit": "Seven shared backgrounds, exposed during development."
+    }
+  ]
+}

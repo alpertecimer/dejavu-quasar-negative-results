@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this version and credit the underlying surveys and papers in SOURCES.md."
+type: software
+title: "DEJAVU | When quasar lens searches fail"
+version: "1.0.0"
+authors:
+  - family-names: Tecimer
+    given-names: Ahmet Alper
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - gravitational lensing
+  - quasar pairs
+  - negative results
+  - astronomical seeing
+  - injection recovery

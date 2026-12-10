@@ -1,0 +1,16 @@
+field,kind,block,layer
+J0043+0424,DQ,1,ls-dr10-south
+J0028+0631,lens,1,ls-dr10-south
+J0154-0048,DQ,2,ls-dr10-south
+SDSSJ0820+0812,lens,2,ls-dr10-south
+J1424+3439,DQ,3,ls-dr9-north
+SDSSJ1617+3827,lens,3,ls-dr9-north
+J1643+3156,DQ,4,ls-dr10-south
+J0102+2445,lens,4,ls-dr10-south
+J0843+4733,PQ,5,ls-dr9-north
+SDSS1206+4332,lens,5,ls-dr9-north
+J1640+1045,lens,6,ls-dr10-south
+J1246+5030,PQ,7,ls-dr9-north
+J0949+4208,lens,7,ls-dr9-north
+J1351+5224,PQ,8,ls-dr9-north
+J1831+5447,lens,8,ls-dr9-north
