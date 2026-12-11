@@ -25,6 +25,10 @@ The patch-5 threshold was the primary local test. Patch sizes 3 and 7 are sensit
 3. For a generalization claim, freeze your design and evaluate new sky systems, including spectroscopically classified difficult negatives. Separate catalog coverage, alert rate, delay accuracy and source localization.
 4. Keep unobservable cases separate from negative results. Do not train on these cases and describe them as a blind test.
 
-## AI use and responsibility
+## Human decisions and AI assistance
 
-This is a non-institutional hobby project. Its human initiator set the research direction and chose to document negative results. Codex and ChatGPT helped generate hypotheses, choose provisional rules, write and run analyses, audit outputs and draft the release. Some checks used separate AI sessions. These were internal checks, with shared tools and assumptions. They are not independent human replication. Errors in code, source attribution and interpretation remain possible. No telescope time was requested.
+Ahmet Alper Tecimer initiated this independent hobby investigation, set its goal and resource limits, questioned whether the reference labels and methods were reliable, approved a change in approach and decided to stop the search and share negative results.
+
+ChatGPT and Codex contributed substantially to the design and execution. They proposed hypotheses, controls and decision rules, assisted with literature searches and interpretation, and drafted the text. Codex wrote and ran the analysis and verification software, processed archival inputs, generated simulations and produced the report graphics from recorded results. Several checks used separate AI sessions with shared assumptions and tools.
+
+The input manifests, derived results and replay scripts document which calculations ran. The artificial sources and null maxima are simulations. The comparisons against archived data are internal checks. Independent human replication and peer review remain open. See [replay instructions](REPRODUCIBILITY.md) and [survey credits](ACKNOWLEDGMENTS.md).
